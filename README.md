@@ -24,7 +24,7 @@
 * 🎓 **Статус:** Активно учусь, исследую low-level разработку и архитектуру ПО
 * 🛠 **Основной стек:** Kotlin, Java, C++, NASM x86_64, C
 * 🐧 **Основная система:** NixOS (Wayland / KDE Plasma / Terminal-first workflow)
-* 🎮 **Текущий фокус:** Разработка Fabric-мода **Maniac** (1.21.10) с GeckoLib-анимациями и 3D-моделями в Blockbench
+* 🎮 **Текущий фокус:** Разработка NeoForge-мода **Maniac** (`ManiacCore` и `ManiacAddon`, 1.21.10) на Kotlin с кастомной скелетной анимацией, биомеханикой и 3D-моделями в Blockbench
 * 🔑 **Инфраструктура:** Централизованный сервис авторизации **OterID** (Cloudflare D1 / OAuth2)
 
 ---
